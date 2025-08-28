@@ -1,0 +1,13 @@
+This repository demonstrates **JavaScript unit and integration tests** using **Jasmine**.
+
+## How to Run
+
+1. Open `tests.html` in your browser.
+2. Jasmine will display the test results.
+
+## Features Tested
+
+- Shopping cart functionality (add, update, delete)
+- Utility functions like `formatCurrency`
+- DOM manipulation
+- localStorage mocking
